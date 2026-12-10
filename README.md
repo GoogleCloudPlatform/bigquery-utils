@@ -17,7 +17,7 @@ This repository is broken up into:
     *   [BigQuery Frequent Items Sketches Demo](/notebooks/bigquery_frequent_items_sketches_demo.ipynb) - Calculating TopN file extensions in Git repos from public Github Dataset.
     *   [BigQuery KLL Sketches Demo](/notebooks/bigquery_kll_sketches_demo.ipynb) - Calculating Quantiles over user defined time-windows.
     *   [BigQuery Theta Sketches Demo](/notebooks/bigquery_theta_sketches_demo.ipynb) - Calculating Distinct User Logins over different months.
-    *   [Geospatial](/dashboards/geospatial) - Colab notebooks for Geospatial Analytics.
+    *   [Geospatial](/notebooks/bigquery_geospatial_visualization.ipynb) - Colab notebooks for Geospatial Analytics.
 *   [Performance Testing](/performance_testing) - Examples for doing performance testing
     *   [JMeter](/performance_testing/jmeter) - Examples for using JMeter to test BigQuery performance
 *   [Scripts](/scripts) - Python, Shell, & SQL scripts
